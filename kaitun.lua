@@ -12,7 +12,7 @@
 local CONFIG = {
 	Name     = "TITANIC HUB",
 	Subtitle = "Key System",
-	FileName = "TitanicHub_Pkey.txt",   -- local saved key
+	FileName = "TitanicHub_key.txt",   -- local saved key
 
 	Junkie = {
 		Service    = "Premium",
